@@ -1,6 +1,6 @@
 
 # Ex 1:Datatypes-Boolean Expression Evaluation in Python
-
+# Date: 18/09/2026
 ## 🎯 Aim
 To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
 
@@ -14,8 +14,20 @@ To write a Python program that evaluates and prints the results of boolean and a
 7. Print the value of `c` with the label "c:".
 8. Print the value of `d` with the label "d:".
 
-## 💻 Program
-Add Code here
+## 💻 Program:
+a = 0 == True
+b = False == False
+c = True + True
+d = False + 9
 
-## Output
-## Result
+print("a is", a)
+print("b is", b)
+print("c:", c)
+print("d:", d)
+
+## Output:
+<img width="282" height="363" alt="Screenshot 2027-01-02 004216" src="https://github.com/user-attachments/assets/43e36292-8300-47df-8f55-a9a582748c49" />
+
+
+## Result:
+The Python program to understand Boolean data type and its operations was executed successfully and the output was verified.
