@@ -1,5 +1,5 @@
 # Datatypes-Read and Print a String in Python
-# Date: 18/092026
+# Date: 18/09/2026
 ## 🎯 Aim
 To write a Python program to read a string from the user and then print it.
 
